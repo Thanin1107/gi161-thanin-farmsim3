@@ -150,7 +150,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   chicken: {fileID: 1749431807}
   cow: {fileID: 1184508018}
-  newAnimal: {fileID: 1412188861}
+  sheep: {fileID: 1412188861}
   farmAnimals:
   - {fileID: 1749431807}
   - {fileID: 1184508018}
@@ -621,7 +621,7 @@ GameObject:
   - component: {fileID: 1412188862}
   - component: {fileID: 1412188861}
   m_Layer: 0
-  m_Name: NewFramAnimal
+  m_Name: Sheep
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
